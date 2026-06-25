@@ -1,0 +1,13 @@
+# Default ignored files
+/shelf/
+/.idea/workspace.xml
+
+# IntelliJ
+.idea/
+
+# Build files
+out/
+*.class
+
+# Module files
+*.iml
